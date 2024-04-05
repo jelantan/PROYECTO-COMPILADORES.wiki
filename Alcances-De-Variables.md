@@ -1,4 +1,4 @@
-# El alcance de Tuto+ define dónde se puede acceder a una determinada variable o método en un programa.
+**El alcance de Tuto+ define dónde se puede acceder a una determinada variable o método en un programa.**
 
 # -	Libro (Alcance Global):
 •	Son variables declaradas a nivel de clase pero fuera de cualquier método, constructor o bloque.
