@@ -8,6 +8,7 @@ aprovechar el lenguaje de programación personalizado integrado en los
 los avances tecnológicos nos ofrecen herramientas cada vez más 
 poderosas, y una de ellas es la capacidad de programar, es decir, de dar 
 instrucciones a una computadora para que realice tareas específicas. 
+
 En esta explicación, descubriremos cómo usar este lenguaje de 
 programación en los útiles escolares para potenciar nuestras habilidades de 
 resolución de problemas, lógica y creatividad. Desde desarrollar simples 
