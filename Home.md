@@ -1,7 +1,8 @@
 
 ![Documento A4 Portada Informe Proyecto Profesional Verde y Blanco](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/9b7c97bb-c6dc-44cc-b6d0-2b15f5aa56d7)
 
-### ¡Bienvenidos! En esta breve introducción, exploraremos cómo podemos 
+### INTRODUCCION
+¡Bienvenidos! En esta breve introducción, exploraremos cómo podemos 
 aprovechar el lenguaje de programación personalizado integrado en los 
 útiles escolares para potenciar nuestro aprendizaje y creatividad. Hoy en día, 
 los avances tecnológicos nos ofrecen herramientas cada vez más 
