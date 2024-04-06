@@ -14,3 +14,10 @@ programación en los útiles escolares para potenciar nuestras habilidades de
 resolución de problemas, lógica y creatividad. Desde desarrollar simples 
 programas de cálculo hasta crear juegos interactivos, las posibilidades son 
 infinitas. 
+
+# Manual de Usuario:
+
+[manual.pagina.tuto+.pdf](https://github.com/jelantan/PROYECTO-COMPILADORES/files/14892469/manual.pagina.tuto%2B.pdf)
+
+# link video:
+
