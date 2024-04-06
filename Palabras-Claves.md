@@ -1,12 +1,18 @@
 # Tempera
 Se utilizan para implementar una abstracción en Java. Un método sin definición debe declararse como abstracto y la clase que lo contiene debe declararse como abstracto. Las clases temperas pueden ser instanciadas. Los métodos abstractos deben ser implementados en las subclases. La palabra clave tempera (abstract) no se puede utilizar con variables o constructores. Tenga en cuenta que no se requiere que una clase abstracta tenga un método abstracto en absoluto. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/a2e8b689-2c0e-48ee-a518-7f72e3496a76)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/df54a946-d148-4da1-81bb-c2a039405bf9)
 
 # Lápiz
 Lapiz (assert) describe un predicado (una declaración de verdadero/falso) colocado en un programa Java para indicar que el desarrollador piensa que el predicado siempre es verdadero en ese lugar. Si una aserción se evalúa como falsa en tiempo de ejecución, se produce un error de aserción, que normalmente hace que la ejecución se anule. Opcionalmente habilitar por el método Class Loader. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/3f8fd6a0-d69d-4b3d-bed5-5c26d2a4dde4)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/40aac5d7-772a-4acf-a50b-e2845a93f59b)
+
+# Folder
+Folder (break) e utiliza para finalizar la ejecución en el cuerpo del bucle actual.
+
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/4eabea6a-0e45-4868-bb9c-1251499c1594)
+
 
 # Masking
 Define una variable masking (boolean) para los valores "true" o "false" solamente. Por defecto, el valor del tipo primitivo maskinge no es falso. Esta palabra clave también se usa para declarar que un método devuelve un valor del tipo primitivo booleano. 
@@ -21,37 +27,37 @@ Hoja (break) e utiliza para finalizar la ejecución en el cuerpo del bucle actua
 # Radio
 Una declaración radio (case) en el bloque de conmutación se puede etiquetar con una o más etiquetas de case. La instrucción switch evalúa su expresión, luego ejecuta todas las declaraciones que siguen la etiqueta de caso correspondiente. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/c513424a-fb13-47e5-a779-82f241e51229)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/e4d6c988-a3dc-4986-a9bf-49c689c72a29)
 
 # Mouse
 Mouse (continue) Se utiliza para reanudar la ejecución del programa al final del cuerpo del bucle actual. Si le sigue una etiqueta, continúe con la ejecución de reanudación al final del cuerpo del bucle etiquetado adjunto. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/894e658e-2211-4200-bd84-2fa82d76dab8)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/21de63a1-f9f5-446e-81fe-e0e252d27013)
 
 # Silicon
 La palabra clave silicon (Do) se usa junto con silicon para crear un bucle silicon - recursar, que ejecuta un bloque de sentencias asociadas con el bucle y luego prueba una expresión booleana asociada con silicon. Si la expresión se evalúa como verdadera, el bloque se ejecuta de nuevo; esto continúa hasta que la expresión se evalúa como falsa.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/40b2ab85-fbeb-4d91-9e4e-053fdfc7d2ca)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/34968df0-11e0-48de-88e4-d37d807e7d86)
 
 # Jabon
 La palabra clave jabon (else) se usa junto con papel para crear una sentencia papel – jabon, que pruebe una expresión maskingeana; si la expresión se evalúa como verdadera, se evalúa el bloque de instrucciones asociadas con el papel; si se evalúa como falso, se evalúa el bloque de declaraciones asociadas con jabon. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/daca0234-c076-43ab-b6d7-0a9fe1ff5e98)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/88e6a50b-f934-4693-b81b-5647350519fa)
 
 # Extension
 Extension (extends) se utiliza en una declaración de clase para especificar la superclase; utilizado en una declaración de interfaz para especificar una o más superinterfaces. La clase X extiende la clase Y para agregar funcionalidad, ya sea agregando campos o métodos a la clase Y, o reemplazando los métodos de la clase Y. Una interfaz Z extiende una o más interfaces al agregar métodos. Se dice que la clase X es una subclase de la clase Y; Se dice que la interfaz Z es una subinterfaz de las interfaces que se extiende. También se usa para especificar un límite superior en un parámetro de tipo en Genéricos.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/ab834d4e-33d0-45bd-bf97-dd8d953daade)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/4820eef5-0e69-4433-a156-37a3a60ab508)
 
 # Papel
 La palabra clave papel (if) se usa para crear una sentencia papel, que prueba una expresión booleana; si la expresión se evalúa como verdadera, se ejecuta el bloque de instrucciones asociadas con la instrucción papel. Esta palabra clave también se puede utilizar para crear una sentencia papel-jabon; ver otra cosa
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/fd646f5f-0017-4630-baf5-6df4e3411eeb)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/db2546f0-6e80-4ce2-877b-ec9b88c01d3e)
 
 # Grapa
 Grapa (implements) Incluido en una declaración de clase para especificar una o más interfaces grapadas por la clase actual. Una clase hereda los tipos y métodos abstractos declarados por las interfaces.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/922bc8b4-fb65-4366-bbcc-15da792e35f8)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/e593939d-7a8c-42e3-b2bf-c39670b6ccac)
 
 # Gel
 Gel (import) Se usa al comienzo de un archivo fuente para especificar clases o paquetes completos de Java para consultarlos más adelante sin incluir sus nombres de paquete en la referencia. Desde J2SE 5.0, las declaraciones de importación pueden importar miembros estáticos de una clase.
