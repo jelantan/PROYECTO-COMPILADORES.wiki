@@ -19,5 +19,5 @@ infinitas.
 
 [manual.pagina.tuto+.pdf](https://github.com/jelantan/PROYECTO-COMPILADORES/files/14892469/manual.pagina.tuto%2B.pdf)
 
-# link video:
+# Link video:
 
