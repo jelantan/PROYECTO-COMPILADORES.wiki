@@ -103,7 +103,7 @@ La PistolaSilicon (throw) Hace que se lance la instancia de excepción declarada
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/c35e911d-4e2d-433e-ba43-7470ab1d0382)
 
-# Plasticina y pegamento
+# Plasticina
 Define un bloque de sentencias que tienen manejo de excepciones. Si se lanza una excepción dentro del bloque Plasticina (try), un bloque Pegamento opcional puede manejar los tipos de excepción declarados. Además, se puede declarar un bloque finalmente opcional que se ejecutará cuando la ejecución salga de las cláusulas Plasticina y Pegamento, independientemente de si se lanza una excepción o no. Un bloque Plasticina debe tener al menos una cláusula Pegamento o un bloque finally.
  
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/d8df795f-1aa9-4dd6-8f57-cc5b58f64d91)
