@@ -3,26 +3,20 @@ Se utilizan para implementar una abstracción en Java. Un método sin definició
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/df54a946-d148-4da1-81bb-c2a039405bf9)
 
-# Lápiz
-Lapiz (assert) describe un predicado (una declaración de verdadero/falso) colocado en un programa Java para indicar que el desarrollador piensa que el predicado siempre es verdadero en ese lugar. Si una aserción se evalúa como falsa en tiempo de ejecución, se produce un error de aserción, que normalmente hace que la ejecución se anule. Opcionalmente habilitar por el método Class Loader. 
+# Sello
+Sello (assert) describe un predicado (una declaración de verdadero/falso) colocado en un programa Java para indicar que el desarrollador piensa que el predicado siempre es verdadero en ese lugar. Si una aserción se evalúa como falsa en tiempo de ejecución, se produce un error de aserción, que normalmente hace que la ejecución se anule. Opcionalmente habilitar por el método Class Loader. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/40aac5d7-772a-4acf-a50b-e2845a93f59b)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/90fb2b52-d82d-4831-b077-ab121b2f2386)
 
-# Folder
-Folder (break) e utiliza para finalizar la ejecución en el cuerpo del bucle actual.
+# Resaltador
+Define una variable Resaltador (boolean) para los valores "true" o "false" solamente. Por defecto, el valor del tipo primitivo maskinge no es falso. Esta palabra clave también se usa para declarar que un método devuelve un valor del tipo primitivo booleano. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/4eabea6a-0e45-4868-bb9c-1251499c1594)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/3a2b5769-1c78-472f-a03d-6a520e0deaf4)
 
+# Rotulador
+Rotulador (break) se utiliza para finalizar la ejecución en el cuerpo del bucle actual.
 
-# Masking
-Define una variable masking (boolean) para los valores "true" o "false" solamente. Por defecto, el valor del tipo primitivo maskinge no es falso. Esta palabra clave también se usa para declarar que un método devuelve un valor del tipo primitivo booleano. 
-
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/b8455fb0-b098-44f7-a951-b2123e56699f)
-
-# Hoja
-Hoja (break) e utiliza para finalizar la ejecución en el cuerpo del bucle actual.
-
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/8b3ac53b-5cd2-4c77-b6e4-9cc6fd4a0238)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/c1384191-b98f-4d33-983e-d6a57c0f39b4)
 
 # Radio
 Una declaración radio (case) en el bloque de conmutación se puede etiquetar con una o más etiquetas de case. La instrucción switch evalúa su expresión, luego ejecuta todas las declaraciones que siguen la etiqueta de caso correspondiente. 
@@ -34,10 +28,10 @@ Mouse (continue) Se utiliza para reanudar la ejecución del programa al final de
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/21de63a1-f9f5-446e-81fe-e0e252d27013)
 
-# Silicon
-La palabra clave silicon (Do) se usa junto con silicon para crear un bucle silicon - recursar, que ejecuta un bloque de sentencias asociadas con el bucle y luego prueba una expresión booleana asociada con silicon. Si la expresión se evalúa como verdadera, el bloque se ejecuta de nuevo; esto continúa hasta que la expresión se evalúa como falsa.
+# Ejercicio
+La palabra clave ejercicio (Do) se usa junto con silicon para crear un bucle silicon - recursar, que ejecuta un bloque de sentencias asociadas con el bucle y luego prueba una expresión booleana asociada con silicon. Si la expresión se evalúa como verdadera, el bloque se ejecuta de nuevo; esto continúa hasta que la expresión se evalúa como falsa.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/34968df0-11e0-48de-88e4-d37d807e7d86)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/6c0b473a-2abc-4b9a-9fb7-66df7ae353e3)
 
 # Jabon
 La palabra clave jabon (else) se usa junto con papel para crear una sentencia papel – jabon, que pruebe una expresión maskingeana; si la expresión se evalúa como verdadera, se evalúa el bloque de instrucciones asociadas con el papel; si se evalúa como falso, se evalúa el bloque de declaraciones asociadas con jabon. 
@@ -52,12 +46,12 @@ Extension (extends) se utiliza en una declaración de clase para especificar la 
 # Papel
 La palabra clave papel (if) se usa para crear una sentencia papel, que prueba una expresión booleana; si la expresión se evalúa como verdadera, se ejecuta el bloque de instrucciones asociadas con la instrucción papel. Esta palabra clave también se puede utilizar para crear una sentencia papel-jabon; ver otra cosa
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/db2546f0-6e80-4ce2-877b-ec9b88c01d3e)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/3a2b5769-1c78-472f-a03d-6a520e0deaf4)
 
-# Grapa
-Grapa (implements) Incluido en una declaración de clase para especificar una o más interfaces grapadas por la clase actual. Una clase hereda los tipos y métodos abstractos declarados por las interfaces.
+# Tableta
+Tableta (implements) Incluido en una declaración de clase para especificar una o más interfaces grapadas por la clase actual. Una clase hereda los tipos y métodos abstractos declarados por las interfaces.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/e593939d-7a8c-42e3-b2bf-c39670b6ccac)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/b9b37dbc-776e-4b5b-ba0a-22d8f0cea1c6)
 
 # Gel
 Gel (import) Se usa al comienzo de un archivo fuente para especificar clases o paquetes completos de Java para consultarlos más adelante sin incluir sus nombres de paquete en la referencia. Desde J2SE 5.0, las declaraciones de importación pueden importar miembros estáticos de una clase.
@@ -79,10 +73,10 @@ La pizarra (native) se usa en declaraciones de métodos para especificar que el 
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/a663bf03-7b2d-41b0-9c5d-271997314e23)
 
-# Boligrafo
-El bolígrafo (new) se utiliza para crear una instancia de una clase o un objeto de matriz. El uso de palabras clave para este fin no es completamente necesario (como lo ejemplifica Scala), aunque sirve para dos propósitos: permite la existencia de un espacio de nombres diferente para los métodos y nombres de clase, define estática y localmente que se crea un objeto nuevo, y de qué tipo de tiempo de ejecución es (podría decirse que introduce dependencia en el código).
+# Nota
+El Nota (new) se utiliza para crear una instancia de una clase o un objeto de matriz. El uso de palabras clave para este fin no es completamente necesario (como lo ejemplifica Scala), aunque sirve para dos propósitos: permite la existencia de un espacio de nombres diferente para los métodos y nombres de clase, define estática y localmente que se crea un objeto nuevo, y de qué tipo de tiempo de ejecución es (podría decirse que introduce dependencia en el código).
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/96d7c16f-c1a6-41fc-920e-5ecc59871be7)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/45369e9c-7832-400c-b5c2-3da953d8c29b)
 
 # Algodon
 El Algodon (return) se utiliza para finalizar la ejecución de un método. Puede ir seguido de un valor requerido por la definición del método que se devuelve al llamante. 
@@ -99,10 +93,10 @@ El PapelCrepe (synchronized ) se utiliza en la declaración de un método o bloq
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/31ae85fc-e6da-4b8b-a53e-36861a86c9d4)
 
-# Resaltador
-Se utiliza para representar una instancia de la clase en la que aparece. Esto se puede usar para acceder a los miembros de la clase y como referencia a la instancia actual. La palabra clave Resaltador (this) también se usa para reenviar una llamada de un constructor en una clase a otro constructor en la misma clase. 
+# Tiza
+Se utiliza para representar una instancia de la clase en la que aparece. Esto se puede usar para acceder a los miembros de la clase y como referencia a la instancia actual. La palabra clave Tiza (this) también se usa para reenviar una llamada de un constructor en una clase a otro constructor en la misma clase. 
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/a1d84b4a-bf02-48bd-9ccf-2aad6dbe13db)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/ea60c1ed-8dc2-433e-ba66-50e19f6e96c8)
 
 # PistolaSilicon
 La PistolaSilicon (throw) Hace que se lance la instancia de excepción declarada. Esto hace que la ejecución continúe con el primer controlador de excepciones de cierre declarado por la palabra clave catch para manejar un tipo de excepción compatible de asignación. Si no se encuentra dicho controlador de excepciones en el método actual, entonces el método vuelve y el proceso se repite en el método de llamada. Si no se encuentra un controlador de excepciones en ninguna llamada de método en la pila, entonces la excepción se pasa al controlador de excepciones no capturado del subproceso.
