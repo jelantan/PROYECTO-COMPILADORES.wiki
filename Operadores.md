@@ -40,8 +40,8 @@ Agenda (AND Lógico ‘&&’) Retorna verdadero si ambas expresiones son verdade
 
 -	**Pin:**
 Pin (or logico ‘| |’ ) Retorna verdadero si al menos una de las expresiones es verdadera.
--	**Escuadra:**
-Escuadra(not logico ‘ | ‘ Retorna verdadero si la expresión es falsa y viceversa.
+-	**Mina:**
+Mina(not logico ‘ | ‘ Retorna verdadero si la expresión es falsa y viceversa.
 
 
 # Operadores de Bitwise (BIT a BIT)
