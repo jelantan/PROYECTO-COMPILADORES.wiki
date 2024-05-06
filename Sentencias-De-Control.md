@@ -13,10 +13,10 @@ Las sentencias de bucle nos van a permitir ejecutar un bloque de sentencias tant
 
 ![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/fefbb75d-a680-4f3b-bab4-a65105e53bf6)
 
-# Sacabocado
+# Pegamento
 El sacabocado (catch) funciona para manejar errores y excepciones en Java. Ayudan a que el programa siga ejecutándose incluso cuando se producen errores.
 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/e34f46fa-1992-41fd-bf6d-fd7dc8abc7e3)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/f405b032-2a6c-4b6e-a5a2-277948b1e773)
 
 # Calculadora
 La calculadora (finally) es fundamental para manejar errores y excepciones en Java. Ayudan a que el programa siga ejecutándose incluso cuando se producen errores.
