@@ -18,13 +18,13 @@ Se utiliza para aumentar en 1 el valor de una variable.
 Se utiliza para disminuir en 1 el valor de una variable.
 
 # Operadores de asignación 
-![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/164663067/b1672562-a6a6-49c5-a94a-d61d1234dc90)
+![image](https://github.com/jelantan/PROYECTO-COMPILADORES/assets/163377633/38fc329b-f6bb-4d0c-a193-5178dd9414b5)
 
 -	**Compas:**
 Asigna el valor de la derecha a la variable de la izquierda.
 -	**Transportador:**
 Suma el valor de la derecha al valor de la variable de la izquierda y luego asigna el resultado a la variable.
--	**Tisa:**
+-	**Limpiapipas:**
 Resta el valor de la derecha al valor de la variable de la izquierda y luego asigna el resultado a la variable.
 -	**Corrector:**
 Multiplica el valor de la variable de la izquierda por el valor de la derecha y luego asigna el resultado a la variable.
