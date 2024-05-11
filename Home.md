@@ -17,7 +17,7 @@ infinitas.
 
 # Manual de Usuario:
 
-[manual.pagina.tuto+.pdf](https://github.com/jelantan/PROYECTO-COMPILADORES/files/14892469/manual.pagina.tuto%2B.pdf)
+[2MANUAL TUTO+.pdf](https://github.com/jelantan/PROYECTO-COMPILADORES/files/15281782/2MANUAL.TUTO%2B.pdf)
 
 # Link video:
 
