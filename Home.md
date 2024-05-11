@@ -23,3 +23,5 @@ infinitas.
 
 https://youtu.be/voPoodKKDq8
 
+# Link video fase 2 Analisis lexico
+
