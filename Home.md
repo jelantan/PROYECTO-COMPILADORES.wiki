@@ -27,6 +27,6 @@ https://youtu.be/voPoodKKDq8
 
 https://www.youtube.com/watch?v=cpr3BW5W9NQ
 
-# Link video fase 3 Analisis lexico
+# Link video fase 3 Analisis sintactico
 
 https://youtu.be/ORhaCUKVEHA
