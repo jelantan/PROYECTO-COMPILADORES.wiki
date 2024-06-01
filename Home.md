@@ -26,3 +26,7 @@ https://youtu.be/voPoodKKDq8
 # Link video fase 2 Analisis lexico
 
 https://www.youtube.com/watch?v=cpr3BW5W9NQ
+
+# Link video fase 3 Analisis lexico
+
+https://youtu.be/ORhaCUKVEHA
